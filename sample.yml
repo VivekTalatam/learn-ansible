@@ -1,0 +1,7 @@
+- name: Sample_playbook
+  hosts: all
+  tasks:
+    - name: Printing statement
+      ansible.builtin.debug:
+        msg: Hello, I'm printing this mesage in remote server from the workstation server.
+        
